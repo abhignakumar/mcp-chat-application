@@ -104,4 +104,6 @@ mcp-project/
 
 ## 🖼️ Video Demo
 
-<video src="https://baiwu1pfpcxb8bca.public.blob.vercel-storage.com/MCPProjectDemo.mov" width="500" height="300" controls></video>
+Click on the below thumbnail to watch the video.
+
+[![Video Demo](./thumbnail.png)](https://drive.google.com/file/d/1FJvipP3BoeMpHkzFMWF3prLVMS3f2KNy/view?usp=sharing)
